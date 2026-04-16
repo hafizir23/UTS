@@ -1,0 +1,23 @@
+# Git
+.git
+.github
+
+# Local environment files (avoid baking secrets into the image)
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode
+.DS_Store
+Thumbs.db
+
+# Dependencies built inside Docker
+/vendor
+/node_modules
+
+# Not needed in runtime image
+/database
+
+# Logs
+*.log
