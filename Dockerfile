@@ -10,7 +10,7 @@ COPY . .
 RUN composer dump-autoload --optimize
 
 
-FROM php:8.2-apache
+FROM php:8.4-apache
 WORKDIR /var/www/html
 
 RUN apt-get update; \
