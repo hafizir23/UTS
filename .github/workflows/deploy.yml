@@ -24,3 +24,4 @@ steps:
         sudo docker stop $(sudo docker ps -q) || true
         sudo docker run -d -p 80:80 --env-file .env clean-city
 ```
+
